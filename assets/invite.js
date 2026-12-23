@@ -39,7 +39,10 @@ export function render(doc, root, r, code, retry, testflight) {
     textsBox.append(el(doc, 'p', COPY.textsAfter));
     textsBox.append(el(doc, 'p', COPY.textsFallback(showNumber(r.number), code), { class: 'small muted' }));
     textsBtn.addEventListener('click', () => { textsBox.hidden = false; });
-    choices.append(textsBtn, el(doc, 'p', COPY.textsWhat, { class: 'muted' }), textsBox);
+    const terms = el(doc, 'p', `${COPY.textsTerms} `, { class: 'small muted' });
+    terms.append(el(doc, 'a', COPY.textsTermsLink, { href: '/terms/#texts' }), ' · ',
+      el(doc, 'a', COPY.textsPrivacyLink, { href: '/privacy/#texts' }));
+    choices.append(textsBtn, el(doc, 'p', COPY.textsWhat, { class: 'muted' }), terms, textsBox);
   }
   const appBtn = el(doc, 'button', COPY.app, { type: 'button', class: 'btn', 'aria-expanded': 'false' });
   const appBox = el(doc, 'div', null, { class: 'appbox', hidden: '' });

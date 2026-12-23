@@ -91,6 +91,10 @@ export const COPY = {
   ],
   texts: 'Get texts',
   textsWhat: 'No app needed. You reply with a number.',
+  // Owner-approved small print (2026-12-23), shown wherever "Get texts" is.
+  textsTerms: 'A few texts a week. Msg & data rates may apply. Reply HELP for help, STOP to stop.',
+  textsTermsLink: 'Texting terms',
+  textsPrivacyLink: 'Privacy',
   textsAfter: 'Your Messages app will open with a text ready. Just tap Send.',
   textsFallback: (num, code) => `Messages didn't open? Text JOIN ${showCode(code)} to ${num}.`,
   app: 'Get the app',
