@@ -31,7 +31,7 @@
 <table>
   <thead><tr><th>What</th><th>Why</th><th>Kept until</th></tr></thead>
   <tbody>
-    <tr><td data-label="What">Account details: your email, your password (stored scrambled, never readable) and your first name</td><td data-label="Why">To sign you in</td><td data-label="Kept until">You delete your account</td></tr>
+    <tr><td data-label="What">Account details: your email, your password (stored scrambled, never readable) and your first name. If you use Sign in with Apple, we get the email you choose to share, or the private address Apple makes if you hide yours, and Apple's ID for you</td><td data-label="Why">To sign you in</td><td data-label="Kept until">You delete your account</td></tr>
     <tr><td data-label="What">What you and your partner add in the app, such as plans and messages to each other, and which accounts are linked</td><td data-label="Why">To run the app for the two of you</td><td data-label="Kept until">Overwritten as you change it, or deleted when it's no longer needed, when you unlink, or when you delete your account</td></tr>
     <tr><td data-label="What">Times you pick before your partner joins, and when you last changed them</td><td data-label="Why">To show them to you, and have them ready when your partner joins. No one else using Hearth can see them before that</td><td data-label="Kept until">One-off times: deleted soon after they pass. Weekly times: until you remove them, change your role or delete your account. Once your partner joins, they become part of what the two of you share</td></tr>
     <tr><td data-label="What">A notification address for your phone</td><td data-label="Why">To deliver notifications</td><td data-label="Kept until">You sign out or delete your account</td></tr>
@@ -39,7 +39,8 @@
     <tr><td data-label="What">Server logs: the time and network address of each request</td><td data-label="Why">Security and reliability</td><td data-label="Kept until">7 days</td></tr>
   </tbody>
 </table>
-<p>Some settings and downloads stay on your phone only and are never sent to us. They're removed when you sign out, delete your account or delete the app.</p>
+<p>Some settings and downloads stay on your phone only and are never sent to us. They're removed when you sign out or delete your account, with a few exceptions. Your app lock setting stays until you delete your account, and so does the random code we put on crash reports (the code itself is sent with them). If someone didn't finish signing up on this phone, a random account number can stay too, so we can replace an old password on that account.</p>
+<p>If you delete the app without signing out, your iPhone may keep some of this, including your sign-in. To clear it, sign out before you delete the app.</p>
 
 <h2 id="texts">Text messages</h2>
 <p>If your partner enters your number to invite you, or you join by text, we collect:</p>
@@ -66,7 +67,7 @@
   <tbody>
     <tr><td data-label="Provider">Supabase</td><td data-label="What it handles">Our database and sign-in</td></tr>
     <tr><td data-label="Provider">Google (Workspace, Firebase)</td><td data-label="What it handles">Our email, including sign-in codes sent to your address; Android notification delivery</td></tr>
-    <tr><td data-label="Provider">Apple</td><td data-label="What it handles">iPhone notification delivery; app distribution and test builds</td></tr>
+    <tr><td data-label="Provider">Apple</td><td data-label="What it handles">iPhone notification delivery; app distribution and test builds; sign-in, if you use Sign in with Apple</td></tr>
     <tr><td data-label="Provider">Expo</td><td data-label="What it handles">App updates and notification delivery</td></tr>
     <tr><td data-label="Provider">Sentry</td><td data-label="What it handles">Crash reports</td></tr>
     <tr><td data-label="Provider">Textbelt (later Telnyx)</td><td data-label="What it handles">Sending and receiving texts: the mobile number, the texts and the replies</td></tr>
