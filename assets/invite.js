@@ -44,7 +44,8 @@ export function render(doc, root, r, code, retry, testflight) {
       el(doc, 'a', COPY.textsPrivacyLink, { href: '/privacy/#texts' }));
     choices.append(textsBtn, el(doc, 'p', COPY.textsWhat, { class: 'muted' }), terms, textsBox);
   }
-  const appBtn = el(doc, 'button', COPY.app, { type: 'button', class: 'btn', 'aria-expanded': 'false' });
+  // Texts first, the app second (F151). Without texts, the app is the only way in and keeps its button.
+  const appBtn = el(doc, 'button', r.texts ? COPY.appInstead : COPY.app, { type: 'button', class: r.texts ? 'textlink' : 'btn', 'aria-expanded': 'false' });
   const appBox = el(doc, 'div', null, { class: 'appbox', hidden: '' });
   if (testflight) appBox.append(el(doc, 'a', COPY.appInstall, { class: 'btn secondary', href: testflight }));
   appBox.append(el(doc, 'a', COPY.appOpen, { class: 'btn secondary', href: appHref(code) }));
@@ -54,9 +55,10 @@ export function render(doc, root, r, code, retry, testflight) {
     appBox.hidden = false;
     appBtn.setAttribute('aria-expanded', 'true');
   });
-  choices.append(appBtn, el(doc, 'p', COPY.appWhat(r.name), { class: 'muted' }), appBox);
+  choices.append(appBtn);
+  if (!r.texts) choices.append(el(doc, 'p', COPY.appWhat(r.name), { class: 'muted' }));
+  choices.append(appBox);
   root.append(choices);
-  if (r.texts) root.append(el(doc, 'p', COPY.switchLater, { class: 'muted' }));
 }
 
 export async function start(doc, hash, fetchImpl, cfg = {}) {

@@ -82,3 +82,7 @@ footer p { margin: 0 0 6px; }
 .steps { padding-left: 1.3em; max-width: 420px; }
 .steps li { margin: 6px 0; }
 .code { font-size: 22px; letter-spacing: 0.08em; font-variant-numeric: tabular-nums; }
+.textlink {
+  font: inherit; font-size: 15px; color: var(--text); background: none; border: 0; cursor: pointer;
+  min-height: 48px; padding: 0 8px; text-align: center; text-decoration: underline; text-underline-offset: 3px;
+}
