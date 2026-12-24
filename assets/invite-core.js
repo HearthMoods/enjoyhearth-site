@@ -80,8 +80,8 @@ export async function loadInvite(code, { fetchImpl, url, anonKey }) {
 export const COPY = {
   // Owner-approved wording (D134, via the hub). Hearth's own texts stay neutral; this page is
   // unlinked and noindex, and never mentions audio.
-  title: (name) => `${name} invited you to plan and enjoy more sex on Hearth`,
-  line: "Hearth helps couples plan sex ahead, so it's something to look forward to and more fun when it happens.",
+  title: (name) => `${name} invited you to plan more intimacy together on Hearth`,
+  line: "Hearth helps couples plan intimacy ahead, so it's something to look forward to and more fun when it happens.",
   howTitle: 'How it works',
   // No pronoun for her: the page can't know it.
   steps: (name) => [
