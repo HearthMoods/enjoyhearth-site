@@ -1,0 +1,7 @@
+/* Home page only, so the invite and texts pages keep the exact stylesheet Telnyx reviewed. */
+[hidden] { display: none !important; }
+#home:focus, #age-under:focus { outline: none; }
+#age-gate { min-height: 50vh; }
+.steps-wide { padding-left: 1.3em; }
+.steps-wide li { margin-bottom: 12px; }
+#age-under .textlink { padding: 0; }

@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hearth</title>
-<meta name="description" content="Hearth is an app for couples, still in development.">
+<meta name="description" content="Hearth is a relationship and wellness app for adult couples (18+).">
 <meta name="color-scheme" content="dark">
+<link rel="stylesheet" href="/home.css">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -14,14 +15,61 @@
 <nav aria-label="Site"><a href="/" aria-current="page">Home</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/support/">Support</a></nav>
 </header>
 <main>
-<h1>Hearth</h1>
-<p class="lead">Hearth is an app for couples, still in development.</p>
-<p>Questions? Email <a href="mailto:team@enjoyhearth.app">team@enjoyhearth.app</a>.</p>
+<section id="age-gate">
+<h1>Hearth is for adults</h1>
+<p class="lead">Hearth is a relationship and sexual-wellness app for couples. You must be 18 or older to continue.</p>
+<div class="choices">
+<button class="btn" id="age-yes" type="button">I'm 18 or older</button>
+<button class="btn secondary" id="age-no" type="button">I'm under 18</button>
+</div>
+<noscript><p>This page needs JavaScript to ask your age. For help, email <a href="mailto:team@enjoyhearth.app">team@enjoyhearth.app</a>.</p></noscript>
+</section>
+
+<section id="age-under" tabindex="-1" hidden>
+<h1>Sorry, Hearth is only for adults</h1>
+<p class="lead">You must be 18 or older to use Hearth or see this page.</p>
+<p><button class="textlink" id="age-back" type="button">I tapped that by mistake</button></p>
+</section>
+
+<div id="home" tabindex="-1" hidden>
+<h1>Make time for each other again</h1>
+<p class="lead">Hearth helps couples plan time together for intimacy, and helps them get in the mood for it.</p>
+<p>In a long relationship, it's common for one of you to be in the mood more often than the other. Add work, kids and tired evenings, and it's easy to end up guessing, or not bringing it up at all. Hearth gives you a simple way to plan it together.</p>
+
+<h2>How it works</h2>
+<ol class="steps-wide">
+  <li><strong>Pick times that could work.</strong> The partner who's in the mood less often picks the times, and can add a backup.</li>
+  <li><strong>See what fits.</strong> The other partner says which times work, in the app or by text.</li>
+  <li><strong>Get in the mood.</strong> Listen to an audio story to relax and warm up. Your partner never sees what you listen to.</li>
+  <li><strong>Invite your partner when you're ready.</strong> They get an invite to join you now, in a bit, or at a set time.</li>
+</ol>
+<p>Plans can change. Either of you can say a time no longer works.</p>
+
+<h2>One of you can just use texts</h2>
+<p>Only one of you needs the app. The other can choose to get plans by text and answer with a number, like this:</p>
+<p class="sms">Hearth: Sarah's hoping for time together Thu 8-10pm (or Sat 7:30-9pm as a backup). Reply 1 both work, 2 just Thu, 3 just Sat, 4 neither. Reply STOP to opt out.</p>
+<p>Nobody gets plans by text unless they agree to it, and they can reply STOP at any time. Our texts never contain adult content or marketing. <a href="/texts/">How texts work</a></p>
+
+<h2>What to expect</h2>
+<ul>
+  <li><strong>Adults only.</strong> Hearth is for couples aged 18 and over.</li>
+  <li><strong>Audio, not pictures.</strong> The stories are written for adults. Hearth has no explicit photos or videos.</li>
+  <li><strong>Private.</strong> We don't sell your data or use it for ads. See our <a href="/privacy/">privacy policy</a>.</li>
+  <li><strong>Not medical advice.</strong> Hearth isn't therapy or counseling.</li>
+</ul>
+
+<h2>Where we are now</h2>
+<p>Hearth is in testing with a small group of couples in the United States. It isn't open to everyone yet.</p>
+
+<h2>Who runs Hearth</h2>
+<p>Hearth is made by Havilon LLC, a US company. Questions? Email <a href="mailto:team@enjoyhearth.app">team@enjoyhearth.app</a> or visit <a href="/support/">Support</a>.</p>
+</div>
 </main>
 <footer>
 <p>Hearth is operated by Havilon LLC.</p>
 <p>30 N. Gould St. #70741, Sheridan, WY 82801</p>
 <p><a href="mailto:team@enjoyhearth.app">team@enjoyhearth.app</a></p>
 </footer>
+<script type="module" src="/assets/age.js"></script>
 </body>
 </html>
